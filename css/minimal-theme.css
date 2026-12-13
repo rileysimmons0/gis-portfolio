@@ -248,3 +248,133 @@ strong {
 .project-thumb {
   border-color: var(--line-subtle);
 }
+
+/* --------------------------------------------------
+   Forest-green accents and clear section dividers
+   -------------------------------------------------- */
+
+/* Bring back the forest-green navigation bar while keeping
+   the main content areas white. */
+.site-header,
+.top {
+  background: #183b2e;
+  color: #ffffff;
+  border-bottom: 1px solid #315c46;
+}
+
+.site-header .nav a,
+.topnav a {
+  color: #ffffff;
+}
+
+.site-header .nav a:hover,
+.site-header .nav a:focus,
+.topnav a:hover,
+.topnav a:focus {
+  color: #c5d8c5;
+}
+
+.site-header .toggle {
+  color: #ffffff;
+  background: transparent;
+  border-color: #8da895;
+}
+
+@media (max-width: 620px) {
+  .site-header .nav {
+    background: #183b2e;
+    border-color: #315c46;
+  }
+
+  .site-header .nav a {
+    color: #ffffff;
+  }
+}
+
+/* Use thin, quiet rules to separate each homepage section. */
+.section + .section {
+  border-top: 1px solid #dfe7df;
+}
+
+/* Add matching dividers to the content blocks on project pages. */
+.main {
+  border-top: 1px solid #dfe7df;
+}
+
+.main > .two {
+  border-top: 1px solid #dfe7df;
+  padding-top: 30px;
+}
+
+.main > .gallery {
+  border-top: 1px solid #dfe7df;
+}
+
+/* Keep green present in small details throughout the site. */
+.eyebrow,
+.main .kicker {
+  color: #557a60;
+}
+
+.text-link {
+  border-bottom-color: #789477;
+}
+
+.chips span,
+.experience-year,
+.contact-icon {
+  background: #edf3ed;
+  color: #315c46;
+  border-color: #d9e5d9;
+}
+
+.experience-marker {
+  background: #557a60;
+  border-color: #e6efe6;
+}
+
+.card-type,
+.text-link,
+.card a {
+  color: #315c46;
+}
+
+.back {
+  background: #315c46;
+  color: #ffffff;
+}
+
+.back:hover {
+  background: #183b2e;
+}
+
+/* Restore the forest-green footer without bringing back
+   the old photographic or patterned background. */
+.footer,
+.project-page-footer {
+  background: #183b2e;
+  color: #e8efe8;
+  border-top: 1px solid #315c46;
+}
+
+.footer .copyright,
+.footer .footer-end,
+.project-page-footer {
+  color: #e8efe8;
+}
+
+.footer .footer-end {
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.footer .back-to-top {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid #8da895;
+}
+
+.footer .back-to-top:hover,
+.footer .back-to-top:focus-visible {
+  background: #315c46;
+  border-color: #c5d8c5;
+}
