@@ -12,7 +12,8 @@ This portfolio uses three languages:
 gis-portfolio/
 ├── index.html                    Main homepage content
 ├── css/
-│   ├── home.css                  Homepage colors and layouts
+│   ├── home.css                  Homepage-specific layout and styling
+│   ├── minimal-theme.css          Shared white theme across all pages
 │   ├── ms4-dashboard.css         Dashboard project page styles
 │   └── ms4-map-series.css        Map Series project page styles
 ├── js/
