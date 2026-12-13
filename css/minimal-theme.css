@@ -378,3 +378,15 @@ strong {
   background: #315c46;
   border-color: #c5d8c5;
 }
+
+
+/* Make the divider appear above every major white content section. */
+main > .section,
+body > .section {
+  border-top: 1px solid #dfe7df;
+}
+
+/* Keep the contact section separated from the resume section as well. */
+#contact {
+  border-top: 1px solid #dfe7df;
+}
