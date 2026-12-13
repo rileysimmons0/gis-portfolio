@@ -1,0 +1,250 @@
+/*
+  MINIMAL WHITE THEME
+  -------------------
+  Shared visual styling for the homepage and project pages.
+  The photographic hero banners are intentionally kept.
+  All other page sections use a consistent white background,
+  dark text, subtle gray borders, and restrained forest-green accents.
+*/
+
+:root {
+  --page-white: #ffffff;
+  --text-primary: #1d1d1f;
+  --text-secondary: #6e6e73;
+  --line-subtle: #e5e5e7;
+  --surface-subtle: #f5f5f7;
+}
+
+/* Base page colors and typography */
+html,
+body {
+  background: var(--page-white);
+  color: var(--text-primary);
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+strong {
+  color: var(--text-primary);
+}
+
+/* Homepage navigation: white bar above the photo banner */
+.site-header {
+  position: relative;
+  inset: auto;
+  background: #ffffff;
+  color: var(--text-primary);
+  border-bottom: 1px solid #f0f0f2;
+}
+
+.site-header .nav-row {
+  min-height: 64px;
+}
+
+.site-header .nav a {
+  color: var(--text-primary);
+}
+
+.site-header .nav a:hover,
+.site-header .nav a:focus {
+  color: #55745e;
+}
+
+.site-header .toggle {
+  color: var(--text-primary);
+  background: #ffffff;
+  border: 1px solid #d2d2d7;
+  border-radius: 999px;
+}
+
+/* Mobile navigation dropdown */
+@media (max-width: 620px) {
+  .site-header .nav {
+    background: #ffffff;
+    border: 1px solid var(--line-subtle);
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  }
+}
+
+/* Keep the photo banners, but use white for the content below them */
+.section,
+.intro-grid,
+.projects,
+.details,
+.about-section,
+.resume,
+.contact-section,
+.main,
+.two,
+.gallery {
+  background: #ffffff;
+  color: var(--text-primary);
+}
+
+/* Shared project-page navigation */
+.top {
+  background: #ffffff;
+  color: var(--text-primary);
+  border-bottom: 1px solid #f0f0f2;
+}
+
+.topnav a {
+  color: var(--text-primary);
+}
+
+/* Clean white cards and panels */
+.skills,
+.card,
+.detail-panel,
+.experience-panel,
+.sidebar,
+.contact-link {
+  background: #ffffff;
+  color: var(--text-primary);
+  border: 1px solid var(--line-subtle);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.035);
+}
+
+.card {
+  border-radius: 16px;
+  box-shadow: 0 3px 14px rgba(0, 0, 0, 0.035);
+}
+
+.card:hover {
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.075);
+}
+
+.sidebar {
+  border-radius: 14px;
+}
+
+/* Quiet separators instead of colored section backgrounds */
+.exp,
+.resume,
+.gallery {
+  border-color: var(--line-subtle);
+}
+
+.experience-year,
+.chips span {
+  background: var(--surface-subtle);
+  color: #424245;
+  border-color: var(--line-subtle);
+}
+
+.experience-panel {
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.045);
+}
+
+.experience-marker {
+  background: #6b806e;
+  border-color: #edf0ed;
+}
+
+.about-lead,
+.experience-role,
+.experience-desc,
+.card p,
+.note,
+.gallery p,
+.feature figcaption,
+.main .kicker {
+  color: var(--text-secondary);
+}
+
+.text-link,
+.card a {
+  color: #315c46;
+}
+
+/* Contact becomes a normal white section, not a dark banner */
+.contact-section {
+  color: var(--text-primary);
+}
+
+.contact-section h2,
+.contact-section p:not(.eyebrow) {
+  color: var(--text-primary);
+}
+
+.contact-section p:not(.eyebrow) {
+  color: var(--text-secondary);
+}
+
+.contact-link {
+  border-radius: 14px;
+}
+
+.contact-link:hover {
+  background: var(--surface-subtle);
+}
+
+.contact-icon {
+  background: var(--surface-subtle);
+  color: var(--text-primary);
+}
+
+.contact-link small {
+  color: var(--text-secondary);
+}
+
+/* Minimal footer across all pages */
+.footer {
+  background: #ffffff;
+  color: var(--text-secondary);
+  border-top: 1px solid #f0f0f2;
+}
+
+.footer::before,
+.footer::after {
+  display: none;
+}
+
+.footer .footer-end {
+  border-top-color: var(--line-subtle);
+}
+
+.footer .copyright {
+  color: var(--text-secondary);
+}
+
+/* Simple dark button for the back-to-top control */
+.footer .back-to-top {
+  background: #1d1d1f;
+  color: #ffffff;
+  border-color: #1d1d1f;
+}
+
+.footer .back-to-top:hover,
+.footer .back-to-top:focus-visible {
+  background: #3a3a3c;
+}
+
+/* Project-page footer and return link */
+.project-page-footer {
+  background: #ffffff;
+  color: var(--text-secondary);
+}
+
+.back {
+  background: #1d1d1f;
+  color: #ffffff;
+}
+
+.back:hover {
+  background: #3a3a3c;
+}
+
+/* Subtle image framing */
+.feature img,
+.gallery img,
+.project-thumb {
+  border-color: var(--line-subtle);
+}
