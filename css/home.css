@@ -1087,3 +1087,10 @@ button {
 
 }
 
+
+
+/* Stack the professional and education timelines in the About section. */
+.experience-stack {
+  display: grid;
+  gap: 24px;
+}
